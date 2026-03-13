@@ -15,8 +15,15 @@
     "metaTitle": "Tuzla Bilgisayar Teknik Servis ve Tamir Servisi",
     "metaDescription": "Tuzla Bilgisayar Teknik Servis ile cihaz arızalarında hızlı teşhis, güvenli onarım ve yerinde destek alın; bireysel ve kurumsal çözümlere hemen ulaşın.",
     "keywords": [
-      ""
-    ]
+      "tuzla bilgisayar tamiri",
+      "tuzla bilgisayar servisi",
+      "tuzla laptop tamiri",
+      "tuzla teknik servis",
+      "istanbul bilgisayar tamiri"
+    ],
+    "ogImage": "/tuzla-bilgisayar-teknik-servis.webp",
+    "favicon": "/favicon.ico",
+    "logo": "/logo.webp"
   },
   "analytics": {
     "googleAnalytics": "G-9P9CFC0PX5",
