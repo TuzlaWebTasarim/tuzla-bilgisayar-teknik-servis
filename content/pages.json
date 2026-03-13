@@ -1,0 +1,298 @@
+{
+  "homepage": {
+    "hero": {
+      "title": "Tuzla Bilgisayar Teknik Servis",
+      "subtitle": "Tuzla Bilgisayar Teknik Servisi, arızalanan cihazlara hızlı teşhis, güven veren onarım, yerinde destek ve düzenli bilgilendirme sunarak bireysel kullanıcılarla işletmeler için kesintisiz çözüm üretir.",
+      "whatsappText": "WhatsApp Destek",
+      "phoneText": "0 545 181 4040",
+      "cities": [
+        {
+          "name": "Tuzla / İstanbul",
+          "enabled": true
+        },
+        {
+          "name": "",
+          "enabled": false
+        },
+        {
+          "name": "",
+          "enabled": false
+        },
+        {
+          "name": "",
+          "enabled": false
+        },
+        {
+          "name": "",
+          "enabled": false
+        }
+      ],
+      "cta": {
+        "primary": null,
+        "secondary": null
+      },
+      "trustBadges": [
+        {
+          "title": "Hızlı Teşhis",
+          "description": "Arızanın kaynağını kısa sürede belirler, gereksiz işlem yükü oluşturmadan net çözüm yolu sunarız.",
+          "icon": "clock"
+        },
+        {
+          "title": "Şeffaf Süreç",
+          "description": "Her aşamayı açık biçimde aktarır, onay alınmadan ek işlem uygulamayız.",
+          "icon": "briefcase"
+        },
+        {
+          "title": "Yerel Destek",
+          "description": "Tuzla’nın mahalle yapısını bilen ekibimiz, sahaya planlı ve zamanında ulaşır.",
+          "icon": "map-pin"
+        },
+        {
+          "title": "Veri Güvencesi",
+          "description": "Cihaz işlemlerinde dosya güvenliğini gözetir, veri kaybı riskini azaltan kontrollü adımlar izleriz.",
+          "icon": "users"
+        },
+        {
+          "title": "Kurumsal Disiplin",
+          "description": "Bireysel kullanıcıya da firmalara da düzenli, ölçülü ve kayıtlı servis akışı sağlarız.",
+          "icon": "monitor"
+        }
+      ]
+    },
+    "seoContent1": "<p>Tuzla’da bilgisayar arızası yaşayan kullanıcılar, gecikmeden net çözüm arar. Bu yüzden hazırlanan içerik, yalnızca arama görünürlüğünü değil, güven duygusunu da güçlendirmelidir. Donma, açılmama, ısınma, veri kaybı, ağ kopması ve parça sorunları gibi gerçek ihtiyaçlara temas eden metinler, ziyaretçinin karar sürecini hızlandırır. Tuzla Bilgisayar Teknik Servis odağında kurulan güçlü anlatım, bölgesel görünürlüğü artırırken kurumsal ciddiyeti de ilk bakışta hissettirir. Okuyucu, karşısında laf değil çözüm görmelidir.</p>\n\n<p>İçeriğin yerel niyet taşıması kritik bir etkendir. Çünkü kullanıcı, yalnızca servis değil, bulunduğu ilçeye yakın ve ulaşılabilir ekip arar. Aydınlı, İçmeler, Orhanlı, Yayla, Postane, Evliya Çelebi ve çevre mahallelere hitap eden doğal anlatım, sayfanın bölgesel değerini yükseltir. Teknik sorunları sade dille açıklayan, işlem mantığını net kuran ve güven veren ifadeler taşıyan metinler, arama motorları için daha güçlü sinyal üretir. Böylece sayfa, ziyaretçiyi bekletmeden doğru cevaba taşır.</p>",
+    "services": {
+      "title": "Hizmetlerimiz",
+      "subtitle": "Arızaya uygun müdahale modeliyle hızlı, düzenli ve güven veren teknik çözümler sunuyoruz.",
+      "description": "Yerinde destekten uzaktan çözüme kadar her adımı planlı yürütür, cihazı ve süreci gereksiz bekleyişten koruruz.",
+      "keywords": [
+        "Server",
+        "Altyapı",
+        "Veri Depolama",
+        "Antivirüs",
+        "Veri Merkezi",
+        "Bilgi Güvenliği",
+        "Veri Yedekleme",
+        "Bilgisayar Tamiri",
+        "Web Tasarım",
+        "BT Destek",
+        "Bulut",
+        "Cloud",
+        "Felaket Yönetimi",
+        "Firewall",
+        "Güvenlik Duvarı",
+        "Kamera Sistemleri",
+        "HotSpot",
+        "IT Destek",
+        "Sunucu Kurulum",
+        "Kablolama",
+        "Web Yazılım",
+        "Kablosuz Ağ",
+        "Kurumsal Bakım Anlaşması",
+        "Kurumsal Mail",
+        "KVKK Danışmanlığı",
+        "Lisanslama",
+        "Network",
+        "Yazılım",
+        "Penetrasyon",
+        "Sanallaştırma",
+        "Server Yönetimi",
+        "Sunucu",
+        "Yapısal Kablolama",
+        "Veri Kurtarma",
+        "Veri Taşıma",
+        "VPN",
+        "Web Hosting",
+        "Yedekleme"
+      ]
+    },
+    "devices": {
+      "title": "Hangi Cihazlara Hizmet Veriyoruz?",
+      "subtitle": "",
+      "items": [
+        {
+          "name": "Laptop",
+          "description": "Tüm marka dizüstü bilgisayarlar.",
+          "icon": "laptop"
+        },
+        {
+          "name": "Masaüstü / PC",
+          "description": "Masaüstü bilgisayar sistemleri.",
+          "icon": "desktop"
+        },
+        {
+          "name": "All in One",
+          "description": "Hepsi bir arada bilgisayarlar.",
+          "icon": "all-in-one"
+        },
+        {
+          "name": "MacBook / iMac",
+          "description": "Apple bilgisayar ve dizüstüler.",
+          "icon": "apple"
+        },
+        {
+          "name": "Yazıcı",
+          "description": "Lazer ve mürekkepli yazıcılar.",
+          "icon": "printer"
+        },
+        {
+          "name": "Modem",
+          "description": "İnternet modem ve router cihazları.",
+          "icon": "modem"
+        },
+        {
+          "name": "Switch / Router",
+          "description": "Ağ anahtarlama ve yönlendirme.",
+          "icon": "switch"
+        },
+        {
+          "name": "NAS / Yedekleme",
+          "description": "Ağ depolama ve yedekleme.",
+          "icon": "nas"
+        },
+        {
+          "name": "Sunucu / Server",
+          "description": "Kurumsal sunucu sistemleri.",
+          "icon": "server"
+        },
+        {
+          "name": "Workstation",
+          "description": "Performanslı iş istasyonları.",
+          "icon": "workstation"
+        },
+        {
+          "name": "Monitör ve Çevre Birimleri",
+          "description": "Ekran, klavye, mouselar.",
+          "icon": "monitor"
+        },
+        {
+          "name": "Acil Destek",
+          "description": "Hızlı ve Profesyonel Destek.",
+          "icon": "zap"
+        }
+      ]
+    },
+    "process": {
+      "title": "Nasıl Çalışırız?",
+      "subtitle": "Başvurudan teslim aşamasına kadar düzenli ve kayıtlı bir akış izleriz.",
+      "description": "Ön bilgi alır, arızayı doğrular, uygun müdahaleyi planlar, işlem sonrası kullanıcıyı net biçimde bilgilendiririz.",
+      "steps": []
+    },
+    "features": {
+      "title": "Neden Biz?",
+      "subtitle": "Karar anında güven veren net süreç ve sahici teknik yaklaşım sunarız.",
+      "description": "Boş vaat kurmayız; sorunu inceler, uygulanacak adımı açıklar, cihazı ihtiyaç dışı işlemlerle yormadan ilerleriz.",
+      "items": []
+    },
+    "technologies": {
+      "title": "Markalar",
+      "subtitle": "Farklı marka ve model yapısına uyumlu teknik deneyimle ilerliyoruz.",
+      "description": "Notebook, masaüstü ve çevre birimlerinde marka farkı gözetmeden uyumlu parça ve doğru işlem yaklaşımı uygularız."
+    },
+    "reviews": {
+      "title": "Müşteri Yorumları",
+      "subtitle": ""
+    },
+    "regions": {
+      "title": "Hizmet Bölgeleri",
+      "subtitle": "Tuzla merkezden çevre mahallelere kadar düzenli servis ağıyla sahadayız.",
+      "description": "İlçe içindeki konum avantajımız sayesinde talepleri gecikmeden değerlendirir, uygun müdahale planını bölgeye göre hızla oluştururuz."
+    },
+    "faq": {
+      "title": "Sıkça Sorulan Sorular",
+      "subtitle": "Tuzla’daki kullanıcıların en çok sorduğu teknik konuları netleştiriyoruz."
+    },
+    "seoContent2": "<p>Bilgisayar Teknik Servis Tuzla arayışında olan kullanıcılar, vakit kaybetmeden doğru ekibe ulaşmak ister. Arıza anı beklemez. Cihaz açılmayabilir. Ekran kararıp iş durabilir. Ağ kopabilir. İşte tam burada, sahaya yakın, süreci açık yöneten ve teknik dili anlaşılır kuran servis yaklaşımı öne çıkar. Tuzla içinde hizmet arayan kişi, yalnızca onarım istemez; güvenilir teşhis, makul yönlendirme ve düzenli iletişim de bekler. Bu nedenle yerel odaklı teknik servis sayfaları, sadece görünür olmak için değil, karar vermeyi kolaylaştırmak için yazılmalıdır.</p>\n\n<p>Bir kullanıcı için hız belirleyicidir. Bir işletme için süreklilik daha da kritiktir. Dosyalara erişilememesi, muhasebe akışının durması, yazıcı bağlantısının kopması ya da sistemin yavaşlaması iş düzenini sarsar. Tuzla merkezli teknik destek yapısı, mahalle bazlı erişim avantajıyla fark yaratır. İçmeler’den Aydınlı’ya, Postane’den Orhanlı’ya kadar yayılan hizmet kurgusu, bölgesel talepleri karşılamada güçlü bir zemindir. Sağlam içerik de bu zemini destekler; çünkü doğru anlatım, doğru kullanıcıyı sayfaya taşır.</p>\n\n<h2>Tuzla Bilgisayar Tamir</h2>\n<p>Tuzla bilgisayar tamir hizmeti, yalnızca bozulan parçayı değiştirmekten ibaret değildir. Asıl değer, arızanın kök nedenini bulmaktır. Kimi cihazda sorun güç devresindedir. Kimi modelde ısıl yükseklik performansı düşürür. Bazı sistemlerde ise yazılım çatışması donmaya yol açar. Doğru inceleme yapılmadığında kullanıcı aynı problemle yeniden karşılaşır. Bu yüzden işlem öncesi teşhis, işlem kadar önemlidir. <strong>Doğru teşhis, sağlıklı onarımın temelidir</strong>. <em>Boş tahmin yerine</em> ölçüm, test ve gözlem gerekir. <u>Parça uyumu</u> da ayrıca gözetilmelidir.</p>\n\n<ul>\n<li>Anakart kaynaklı açılış sorunları dikkatle ayrıştırılmalıdır.</li>\n<li>SSD ve RAM testleri, hız düşüşünün gerçek sebebini gösterir.</li>\n<li>Fan ve termal bakım, ani kapanma riskini azaltır.</li>\n</ul>\n\n<table>\n<tr><th>Arıza Türü</th><th>Belirti</th><th>İlk Müdahale</th></tr>\n<tr><td>Açılmama</td><td>Güç var, görüntü yok</td><td>Adaptör, RAM, anakart kontrolü</td></tr>\n<tr><td>Yavaşlama</td><td>Geç tepki, donma</td><td>Disk sağlığı ve başlangıç analizi</td></tr>\n<tr><td>Isınma</td><td>Fan sesi, kapanma</td><td>Termal bakım ve hava kanalı temizliği</td></tr>\n</table>\n\n<h2>Tuzla Bilgisayar Firmaları</h2>\n<p>Tuzla bilgisayar firmaları arasında seçim yaparken yalnızca fiyat odaklı karar vermek risklidir. Çünkü düşük bedelle başlayan işlemler, sonradan ek maliyet çıkarabilir. Kullanıcı için asıl farkı yaratan şey, açıklık ve kayıt düzenidir. Cihaz hangi nedenle alındı, hangi testler uygulandı, hangi parça önerildi; bunların baştan netleşmesi gerekir. Bir firmanın yerel sahaya hâkim olması da önem taşır. Bölgeyi bilen ekip, erişim süresini daha iyi planlar. <strong>Net süreç, güveni doğrudan artırır</strong>. <em>Karar verirken</em> referans dili ve iletişim düzeni incelenmelidir.</p>\n\n<ol>\n<li>Arıza kabul süreci açık mı, kontrol edin.</li>\n<li>İşlem öncesi bilgilendirme yapılıyor mu, sorun.</li>\n<li>Parça değişimi için onay akışı bulunuyor mu, öğrenin.</li>\n<li>Teslim sonrası destek yaklaşımını mutlaka değerlendirin.</li>\n</ol>\n\n<h2>Tuzla Bilgisayar Servisi</h2>\n<p>Tuzla bilgisayar servisi arayan kişilerin çoğu, zaman baskısı altındadır. Okul işleri durmuştur. Ofis sistemi aksıyordur. Sunum dosyası açılamıyordur. Böyle anlarda hızlı dönüş kritik hale gelir. Fakat hız kadar önemli başka bir unsur vardır: işlemin isabetli olması. Cihazı yalnızca çalışır hale getirmek yetmez; aynı arızanın yeniden yaşanmasını önleyecek kontrol adımları da uygulanmalıdır. Bu yüzden servis yaklaşımı, onarım ve önlem dengesini birlikte taşımalıdır. <strong>Kalıcı çözüm, geçici rahatlamadan daha değerlidir</strong>. <u>Test sonrası doğrulama</u> mutlaka yapılmalıdır.</p>\n\n<table>\n<tr><th>Servis Adımı</th><th>Amaç</th><th>Çıktı</th></tr>\n<tr><td>Ön İnceleme</td><td>Temel arıza tespiti</td><td>İlk yönlendirme</td></tr>\n<tr><td>Detay Kontrol</td><td>Parça ve yazılım analizi</td><td>Kesin sorun başlığı</td></tr>\n<tr><td>Son Test</td><td>İşlem doğrulama</td><td>Teslime uygun durum</td></tr>\n</table>\n\n<h2>Tuzla Bilgisayar Şirketi</h2>\n<p>Tuzla bilgisayar şirketi arayan kullanıcı, teknik bilgi kadar kurumsal düzen de görmek ister. Özellikle ofisler için kayıtlı servis akışı büyük avantaj sağlar. Aynı şirkette birden fazla cihaz bulunduğunda, önceki işlemlerin izlenebilir olması önem kazanır. Hangi cihaza ne yapıldı, hangi tarihte bakım uygulandı, hangi parça takıldı; bunların unutulmaması gerekir. Bu yapı, hem maliyet takibini kolaylaştırır hem de tekrar eden arızaları ayıklamayı sağlar. <strong>Kayıt kültürü olan ekipler, iş sürekliliğine katkı sunar</strong>. <em>Düzenli takip</em> saha kalitesini artırır.</p>\n\n<ul>\n<li>Kurumsal cihazlarda seri numarası takibi yararlıdır.</li>\n<li>Periyodik bakım planı, ani arızaları azaltabilir.</li>\n<li>Uzaktan destekle küçük sorunlar hızla çözülebilir.</li>\n</ul>\n\n<h2>Tuzla Bilgisayar Tamir Servisi</h2>\n<p>Tuzla bilgisayar tamir servisi denildiğinde kullanıcıların ilk beklentisi, cihazın güvenle teslim edilmesidir. Özellikle içinde ticari veri bulunan sistemlerde bu beklenti daha da büyür. Arızalı bir notebook sadece donanım nesnesi değildir; çoğu zaman iş akışının merkezidir. Bu nedenle servis sürecinde veri güvenliği, fiziksel bakım kadar önemlidir. Gereksiz format işlemleri, yanlış parça denemeleri ya da özensiz söküm uygulamaları ciddi kayıp doğurabilir. <strong>Temiz işçilik, teknik kalitenin görünür yüzüdür</strong>. <u>Kontrollü müdahale</u> cihaz ömrünü korur.</p>\n\n<h2>Tuzla Bilgisayar Şirketleri</h2>\n<p>Tuzla bilgisayar şirketleri arasında fark yaratan unsurlardan biri iletişim dilidir. Teknik kadro ne kadar güçlü olursa olsun, kullanıcıya anlaşılır bilgi veremeyen yapı eksik kalır. İnsanlar, cihazlarının neden arızalandığını bilmek ister. Yapılacak işlemin ne işe yaradığını duymak ister. Tahmini teslim süresini öğrenmek ister. Bu basit görünen alan, karar aşamasında güçlü etki üretir. Arıza yönetimi kadar bilgilendirme yönetimi de kalite göstergesidir. <strong>Açık anlatım, kullanıcıyla servis arasındaki mesafeyi kısaltır</strong>. <em>Güven ilişkisi</em> böyle kurulur.</p>\n\n<table>\n<tr><th>Değerlendirme Ölçütü</th><th>Neden Gerekli</th><th>Kullanıcıya Etkisi</th></tr>\n<tr><td>İletişim Açıklığı</td><td>Belirsizliği azaltır</td><td>Karar süresi kısalır</td></tr>\n<tr><td>Teknik Doğruluk</td><td>Yanlış işlemi önler</td><td>Ek maliyet düşer</td></tr>\n<tr><td>Zaman Planı</td><td>Bekleyişi yönetir</td><td>İş akışı korunur</td></tr>\n</table>\n\n<h2>Tuzla Bilgisayar Tamircisi</h2>\n<p>Tuzla bilgisayar tamircisi arayan biri, çoğu zaman hızlı ulaşılabilir bir uzman arar. Fakat erişim kolaylığı tek başına yeterli değildir. Asıl kritik unsur, ustalığın ölçülü uygulanmasıdır. Her arıza aynı yöntemle çözülmez. Bazı cihazlar hassas söküm ister. Bazılarında BIOS tarafı dikkat ister. Kimi modelde ise yalnızca yazılım temizliği yeterli olabilir. Bu yüzden tecrübeli tamirci, önce dinler, sonra inceler, ardından karar verir. <strong>Deneyim, aceleden değil isabetten anlaşılır</strong>. <u>Yerel müdahale gücü</u> de kullanıcı lehine önemli avantaj sağlar.</p>\n\n<h2>Tuzla Bilgisayar Firması</h2>\n<p>Tuzla bilgisayar firması seçerken sayfanın dili bile fikir verir. Gerçek sorunlara değinen, yerel ihtiyacı tanıyan ve hizmet sınırlarını açık yazan metinler daha güven vericidir. Çünkü kullanıcı, karşısında ezber cümleler değil, sahadan gelen bilgi görmek ister. Arızanın ciddiyetine göre yerinde destek, atölye müdahalesi veya uzaktan çözüm öneren yapı daha işlevseldir. Bu yaklaşım, hem bireysel kullanıcıyı hem işletmeleri rahatlatır. <strong>Doğru yönlendirme, işlem başlamadan değer üretir</strong>. <em>Servis kurgusu</em> baştan net kurulmalıdır.</p>\n\n<ul>\n<li>Ev kullanıcıları için hız ve açıklık öne çıkar.</li>\n<li>Ofisler için kayıt düzeni ve süreklilik önemlidir.</li>\n<li>Yerinde destek, taşıma riskini bazı durumlarda azaltır.</li>\n</ul>\n\n<h2>Tuzla Bilgisayar Teknik Destek</h2>\n<p>Tuzla bilgisayar teknik destek hizmeti, sadece arıza sonrası başvurulan bir alan değildir. Düzenli bakım, ağ düzeni, yazılım güncelliği ve çevre birimi uyumu da bu yapının parçasıdır. Özellikle küçük işletmelerde tek cihazdaki sorun, tüm akışı aksatabilir. Yazıcı bağlanmaz, ortak klasör görünmez, e-posta istemcisi hata verir. Böyle durumlarda parça değişiminden önce sistem bütünlüğü düşünülmelidir. Teknik destek anlayışı, anlık müdahale ile devamlı kontrol arasındaki dengeyi kurmalıdır. <strong>İşleyen sistem, doğru bakım kültürüyle korunur</strong>. <u>Önleyici destek</u> çoğu zaman maliyeti düşürür.</p>\n\n<ol>\n<li>Önce kullanım senaryosu belirlenmelidir.</li>\n<li>Ardından riskli alanlar sınıflandırılmalıdır.</li>\n<li>Sonra bakım ve destek takvimi oluşturulmalıdır.</li>\n<li>İşlem sonrası izleme adımı ihmal edilmemelidir.</li>\n</ol>",
+    "seo": {
+      "title": "Tuzla Bilgisayar Teknik Servis ve Tamir Servisi",
+      "description": "Tuzla Bilgisayar Teknik Servis ile cihaz arızalarında hızlı teşhis, güvenli onarım ve yerinde destek alın; bireysel ve kurumsal çözümlere hemen ulaşın.",
+      "keywords": []
+    },
+    "cta": {
+      "title": "Tuzla'da Acil Destek ve Profesyonel Hizmet İçin;",
+      "description": "Hemen Ücretsiz danışmanlık için şimdi iletişime geçin.",
+      "primaryButtonText": "Teklif Al!"
+    },
+    "pricing": {
+      "title": "",
+      "subtitle": "",
+      "description": ""
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "Hakkımızda",
+      "subtitle": "Tuzla Bilgisayar Teknik Servis ekibinin çalışma yaklaşımını, teknik duruşunu ve kullanıcıya sunduğu güven odaklı servis anlayışını bu sayfada bulabilirsiniz."
+    },
+    "content": {
+      "description": "Tuzla Bilgisayar Teknik Servis, arızalanan cihazları yalnızca onaran değil, süreci doğru yöneten bir teknik destek yapısı kurmak için çalışır. İlçe dinamiklerini bilen ekibimiz, bireysel kullanıcılarla işletmelerin zaman kaybını azaltan net çözümler üretir. Her başvuruda önce sorunu anlar, sonra uygun müdahaleyi planlarız. Açık iletişim, dikkatli işçilik ve kayıtlı süreç disipliniyle güven veren bir servis düzeni sunarız.",
+      "mission": "Tuzla’da güven veren, açık süreçli ve hızlı teknik destek sunmak.",
+      "vision": "Yerel ölçekte referans gösterilen teknik servis yapılarından biri olmak.",
+      "values": [],
+      "valuesSubtitle": "Açıklık, zaman disiplini, teknik doğruluk ve kullanıcı güveni çizgimizi sürekli belirler."
+    },
+    "seo": {
+      "title": "Hakkımızda",
+      "description": "Tuzla Bilgisayar hakkında bilgi alın. Yerel deneyim, açık süreç, güven veren teknik yaklaşım ve düzenli destek yapımızı inceleyin.\n",
+      "keywords": []
+    }
+  },
+  "privacy": {
+    "hero": {
+      "title": "Gizlilik Politikası",
+      "subtitle": "Kişisel verilerin hangi amaçlarla işlendiğini, nasıl korunduğunu ve kullanıcı haklarının hangi çerçevede ele alındığını bu sayfada inceleyebilirsiniz."
+    },
+    "content": "<p>Tuzla Bilgisayar Teknik Servis olarak kişisel verilerin korunmasına dikkat ederiz. İletişim formları, teklif talepleri, servis başvuruları ve teknik destek süreçlerinde paylaşılan bilgiler; yalnızca hizmetin yürütülmesi, talebin yanıtlanması ve gerekli bilgilendirmenin sağlanması amacıyla işlenir. Kullanıcıdan alınan ad, soyad, telefon, e-posta, şirket bilgisi, cihaz bilgisi ve servis talep detayları; yetkisiz erişime karşı idari ve teknik önlemlerle korunur.</p><h2>Toplanan Veriler</h2><p>Site kullanımı sırasında iletişim bilgileri, IP kayıtları, teknik cihaz verileri, form içerikleri ve talep ayrıntıları işlenebilir. Servis sürecinde iletilen cihazlarda bulunan kullanıcı verileri, yalnızca arıza tespiti veya onaylanmış işlem gerektiriyorsa değerlendirilir.</p><h2>Veri İşleme Amaçları</h2><ul><li><p>Servis talebini değerlendirmek</p></li><li><p>Teklif ve dönüş sağlamak</p></li><li><p>Arıza sürecini kayıt altına almak</p></li><li><p>İşlem sonrası kullanıcıya bilgi vermek</p></li><li><p>Hukuki yükümlülükleri yerine getirmek</p></li></ul><h2>Veri Güvenliği</h2><p>Kayıtlarımız, erişim yetkisi sınırlandırılmış sistemlerde tutulur. Form ve başvuru içeriklerine yalnızca görevli kişiler erişebilir. Teknik servis sırasında kullanıcı verilerine gelişigüzel müdahale edilmez. Zorunlu olmayan hiçbir dosya incelenmez, kopyalanmaz veya üçüncü kişilerle paylaşılmaz.</p><h2>Veri Paylaşımı</h2><p>Kişisel veriler, açık onay bulunmadıkça ticari amaçla üçüncü kişilere aktarılmaz. Hukuki zorunluluk, resmî talep veya teknik sürecin mecburi gereği dışında paylaşım yapılmaz.</p><h2>Saklama Süresi</h2><p>Veriler, işleme amacı devam ettiği müddetçe veya ilgili mevzuatın öngördüğü süre kadar saklanır. Süre sonunda kayıtlar silinir, yok edilir ya da anonim hâle getirilir.</p><h2>Kullanıcı Hakları</h2><p>Kullanıcılar; verilerinin işlenip işlenmediğini öğrenme, düzeltilmesini isteme, silinmesini talep etme ve işleme kapsamına ilişkin bilgi alma hakkına sahiptir. Talepler, iletişim kanallarımız üzerinden iletilebilir.</p><h2>Politika Güncellemeleri</h2><p>Bu politika, hizmet yapısı veya mevzuat gereği güncellenebilir. Yeni metin, yayımlandığı tarihten itibaren geçerli kabul edilir.</p>",
+    "seo": {
+      "title": "Gizlilik Politikası",
+      "description": "Gizlilik politikası metnini inceleyin. Kişisel veri işleme esasları, güvenlik önlemleri ve kullanıcı hakları burada yer alır.",
+      "keywords": []
+    }
+  },
+  "cookies": {
+    "hero": {
+      "title": "Çerez Politikası",
+      "subtitle": "Sitede kullanılan çerez türlerini, kullanım amaçlarını ve tarayıcı ayarları üzerinden yapılabilecek tercih yönetimini bu sayfada açık biçimde görebilirsiniz.\n"
+    },
+    "content": "<p>Tuzla Bilgisayar Teknik Servis internet sitesinde kullanıcı deneyimini iyileştirmek, teknik işleyişi sürdürmek ve temel performans verilerini anlamak amacıyla çerezlerden yararlanılabilir. Çerezler, ziyaretçinin cihazına kaydedilen küçük veri dosyalarıdır. Bu yapı sayesinde oturum tercihleri korunabilir, sayfa kullanımı ölçülebilir ve teknik hatalar daha sağlıklı analiz edilebilir.</p><h2>Çerez Türleri</h2><ul><li><p>Zorunlu çerezler</p></li><li><p>Performans çerezleri</p></li><li><p>İşlevsellik çerezleri</p></li><li><p>Analitik amaçlı çerezler</p></li></ul><h2>Çerezlerin Kullanım Amaçları</h2><p>Çerezler; site güvenliğini desteklemek, sayfa geçişlerini iyileştirmek, kullanıcı tercihlerini hatırlamak ve teknik sorunları tespit etmek amacıyla kullanılabilir. Bu kayıtlar doğrudan kimlik belirlemek için değil, site işleyişini daha verimli hâle getirmek için değerlendirilir.</p><h2>Çerez Yönetimi</h2><p>Ziyaretçiler, tarayıcı ayarları üzerinden çerezleri sınırlayabilir, silebilir veya tamamen devre dışı bırakabilir. Ancak bazı çerezlerin kapatılması, sitenin belirli işlevlerinde aksama oluşturabilir.</p><h2>Üçüncü Taraf Hizmetleri</h2><p>Site üzerinde kullanılan analiz veya teknik araçlar, kendi çerez yapılarını çalıştırabilir. Bu hizmetlerin veri işleme süreçleri, ilgili sağlayıcıların politikalarına tabidir.</p><h2>Politika Güncellemeleri</h2><p>Çerez politikası, teknik yapı veya mevzuat değişikliklerine göre yenilenebilir. Güncel sürüm, yayına alındığı anda yürürlüğe girer.</p>",
+    "seo": {
+      "title": "Çerez Politikası",
+      "description": "Çerez politikası burada yer alır. Kullanılan çerez türleri, amaçları ve tercih yönetimi hakkında bilgi alın.",
+      "keywords": []
+    }
+  },
+  "sitemap": {
+    "hero": {
+      "title": "Site Haritası",
+      "subtitle": "Site içinde yer alan sayfaların yapısını, içerik bölümlerini ve erişim düzenini daha rahat görmek için bu alanı kullanabilirsiniz.\n"
+    },
+    "seo": {
+      "title": "Site Haritası",
+      "description": "Site haritası ile tüm sayfalara daha kolay ulaşın. Hizmetler, kurumsal sayfalar ve içerik bölümleri tek yerde.",
+      "keywords": []
+    }
+  },
+  "contact": {
+    "hero": {
+      "title": "İletişim",
+      "subtitle": "Destek talebi oluşturmak, teknik sorun bildirmek veya servis süreci hakkında bilgi almak için iletişim kanallarımıza buradan ulaşabilirsiniz."
+    },
+    "info": {
+      "description": "..."
+    },
+    "form": {
+      "description": "..."
+    },
+    "maps": {
+      "iframe": ""
+    },
+    "seo": {
+      "title": "İletişim",
+      "description": "İletişim sayfası üzerinden destek talebi iletin. Teknik yardım, bilgi alma ve başvuru kanallarını görüntüleyin.",
+      "keywords": []
+    }
+  },
+  "footer": {
+    "title": "Tuzla Bilgisayar Teknik Servis",
+    "description": "Tuzla Bilgisayar Teknik Servis, bireysel kullanıcılarla işletmelere hızlı, düzenli ve güven veren teknik destek sunar. Arıza tespiti, onarım ve yerinde müdahale süreçlerini açık iletişimle yönetir, cihazlarınız için doğru çözümü gecikmeden üretir."
+  }
+}

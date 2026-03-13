@@ -1,0 +1,28 @@
+{
+  "site": {
+    "name": "Tuzla Bilgisayar Teknik Servis",
+    "domain": "tuzlabilgisayarteknikservis.com.tr",
+    "district": "Tuzla",
+    "city": "İstanbul"
+  },
+  "contact": {
+    "phone": "0545 181 4040",
+    "email": "info@tuzlabilgisayarteknikservis.com.tr",
+    "whatsapp": "https://wa.me/905451814040?text=Merhaba",
+    "address": "İçmeler Mah. Çağdaş Sok. C Blok No: 398 D:41 34947 Tuzla / İstanbul"
+  },
+  "seo": {
+    "metaTitle": "Tuzla Bilgisayar Teknik Servis ve Tamir Servisi",
+    "metaDescription": "Tuzla Bilgisayar Teknik Servis ile cihaz arızalarında hızlı teşhis, güvenli onarım ve yerinde destek alın; bireysel ve kurumsal çözümlere hemen ulaşın.",
+    "keywords": [
+      ""
+    ]
+  },
+  "analytics": {
+    "googleAnalytics": "G-9P9CFC0PX5",
+    "googleTagManager": ""
+  },
+  "searchConsole": {
+    "verificationCode": "a5KYrec2d2SeLwFAR0S6IxHPtdEUSvNAxBY1_T43k_M"
+  }
+}

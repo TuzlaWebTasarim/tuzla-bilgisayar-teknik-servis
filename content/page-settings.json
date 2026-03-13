@@ -1,0 +1,59 @@
+{
+  "hizmetlerimiz": {
+    "title": "Hizmetlerimiz",
+    "description": "Bilgisayar arızalarına yönelik yerinde, uzaktan ve kurumsal destek başlıklarımızı bu sayfada düzenli biçimde inceleyebilirsiniz.\n",
+    "seo": {
+      "title": "Hizmetlerimiz",
+      "description": "Tuzla Bilgisayar hizmetlerini inceleyin. Yerinde destek, uzaktan çözüm, kurumsal IT desteği ve hızlı müdahale seçenekleri burada.",
+      "keywords": []
+    }
+  },
+  "fiyatlarimiz": {
+    "seo": {
+      "title": "Web Tasarım Fiyatları - 2026",
+      "description": "Web tasarım fiyatlarını etkileyen proje kapsamı, sayfa yapısı, içerik derinliği ve teknik ihtiyaç kalemlerini açık biçimde değerlendirin.\n",
+      "keywords": []
+    },
+    "title": "Web Tasarım Fiyatlarımız",
+    "subtitle": "İhtiyaca göre şekillenen ücret yapısını netleştiren bilgilendirme alanı.",
+    "comparison": {
+      "title": "Paket Özellik Karşılaştırması",
+      "description": "Paketlerin Özelliklerini detaylı olarak karşılaştırın ve size en uygun olanı seçin."
+    }
+  },
+  "hizmet-bolgeleri": {
+    "title": "Hizmet Bölgelerimiz",
+    "subtitle": "Tuzla ve çevresinde destek sunduğumuz mahalleleri, erişim yaklaşımımızı ve bölgesel servis akışını bu sayfada görebilirsiniz.\n",
+    "seo": {
+      "title": "Hizmet Bölgelerimiz",
+      "description": "Tuzla Bilgisayar hizmet bölgelerini inceleyin. İlçe merkezi ve çevre mahallelere sunulan teknik destek ağı burada yer alır.",
+      "keywords": []
+    }
+  },
+  "teklif-al": {
+    "title": "Teklif Al",
+    "description": "Cihaz durumu, ihtiyaç konusu ve destek modeli doğrultusunda ön değerlendirme almak için teklif sayfasını kullanabilirsiniz.",
+    "seo": {
+      "title": "Fiyat Teklifi Al",
+      "description": "Teklif sayfası ile ihtiyacınıza uygun ön değerlendirme alın. Yerinde, uzaktan ve kurumsal destek seçeneklerini görün.",
+      "keywords": []
+    }
+  },
+  "fiyat-hesapla": {
+    "title": "Fiyat Hesaplama",
+    "description": "Proje kapsamına göre maliyet öngörüsü sunan pratik değerlendirme alanı.",
+    "seo": {
+      "title": "Web Tasarım Fiyat Hesaplama",
+      "description": "Web tasarım fiyat hesaplama alanında proje türü, içerik kapsamı ve teknik gereksinimlere göre yaklaşık maliyet öngörüsü oluşturun.\n",
+      "keywords": []
+    }
+  },
+  "gizlilik-politikasi": {
+    "title": "Gizlilik Politikası",
+    "subtitle": "Toplanan veriyi, saklama süresini ve paylaşım sınırlarını açık yazar; haklarınızı net biçimde belirtiriz."
+  },
+  "cerez-politikasi": {
+    "title": "Çerez Politikası",
+    "subtitle": "Çerez türlerini, amaçlarını ve tercih yönetimini anlaşılır anlatır; ölçüm araçlarını şeffaf şekilde listeleriz."
+  }
+}
